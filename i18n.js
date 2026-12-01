@@ -175,6 +175,8 @@
     '주요 옵션': ['Key Options', 'Основные опции', '主要配置', 'Trang bị chính', 'التجهيزات الرئيسية'],
     '특이사항': ['Notes', 'Примечания', '特别事项', 'Ghi chú', 'ملاحظات'],
     '해당차량 출고 시 장착한 선택옵션': ['Factory-installed optional equipment', 'Заводские опции автомобиля', '出厂时选装的配置', 'Tùy chọn lắp từ nhà máy', 'تجهيزات اختيارية من المصنع'],
+    '멀티미디어 내비플러스 I': ['Multimedia Navi Plus I package', 'Пакет Multimedia Navi Plus I', '多媒体导航 Plus I 套装', 'Gói Multimedia Navi Plus I', 'حزمة Multimedia Navi Plus I'],
+    '화이트 크림(WC9) 외장컬러': ['White Cream (WC9) exterior', 'Внешний цвет White Cream (WC9)', '奶油白(WC9)车身色', 'Màu ngoại thất White Cream (WC9)', 'لون خارجي White Cream (WC9)'],
     '승용 (경형)': ['Passenger (Light car)', 'Легковой (малолитражка)', '轿车（轻型）', 'Xe con (hạng nhẹ)', 'ركاب (سيارة خفيفة)'],
     '4단 자동변속기(스텝게이트 타입)': ['4-speed automatic (step-gate)', '4-ступенчатый автомат (step-gate)', '4速自动变速器(阶梯式)', 'Hộp số tự động 4 cấp (step-gate)', 'ناقل أوتوماتيكي 4 سرعات (step-gate)'],
     '무사고 (단순수리 있음 / 도어 교환, 쿼터패널 판금)': ['No accidents (minor repairs / door replaced, quarter panel repaired)', 'Без ДТП (мелкий ремонт / замена двери, рихтовка заднего крыла)', '无事故(有简单维修/更换车门、后翼子板钣金)', 'Không tai nạn (sửa chữa nhỏ / thay cửa, gò vè sau)', 'بدون حوادث (إصلاحات بسيطة / استبدال الباب وسمكرة الرفرف الخلفي)'],

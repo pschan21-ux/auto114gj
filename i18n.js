@@ -802,7 +802,12 @@
     var saved = 'ko';
     try {
       var q = new URLSearchParams(location.search).get('lang');
-      saved = q || localStorage.getItem(LS_KEY) || 'ko';
+      // ?lang=xx 로 들어오면 선택을 저장 → 차량 상세페이지로 이동해도 같은 언어 유지 (/ru 주소용)
+      if (q && LANG_META[q]) localStorage.setItem(LS_KEY, q);
+      var stored = localStorage.getItem(LS_KEY);
+      // 저장된 선택이 없고 브라우저 언어가 러시아어면 러시아어로 시작
+      var nav = (navigator.language || '').toLowerCase();
+      saved = q || stored || (nav.indexOf('ru') === 0 ? 'ru' : 'ko');
     } catch (e) {}
     if (!LANG_META[saved]) saved = 'ko';
     current = saved;

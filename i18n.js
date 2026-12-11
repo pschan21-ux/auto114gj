@@ -175,6 +175,7 @@
     '주요 옵션': ['Key Options', 'Основные опции', '主要配置', 'Trang bị chính', 'التجهيزات الرئيسية'],
     '특이사항': ['Notes', 'Примечания', '特别事项', 'Ghi chú', 'ملاحظات'],
     '해당차량 출고 시 장착한 선택옵션': ['Factory-installed optional equipment', 'Заводские опции автомобиля', '出厂时选装的配置', 'Tùy chọn lắp từ nhà máy', 'تجهيزات اختيارية من المصنع'],
+    '10.25인치 UVO 팩': ['10.25-inch UVO pack', 'Пакет UVO 10,25"', '10.25英寸 UVO 套装', 'Gói UVO 10.25 inch', 'حزمة UVO مقاس 10.25 بوصة'],
     '멀티미디어 내비플러스 I': ['Multimedia Navi Plus I package', 'Пакет Multimedia Navi Plus I', '多媒体导航 Plus I 套装', 'Gói Multimedia Navi Plus I', 'حزمة Multimedia Navi Plus I'],
     '화이트 크림(WC9) 외장컬러': ['White Cream (WC9) exterior', 'Внешний цвет White Cream (WC9)', '奶油白(WC9)车身色', 'Màu ngoại thất White Cream (WC9)', 'لون خارجي White Cream (WC9)'],
     '승용 (경형)': ['Passenger (Light car)', 'Легковой (малолитражка)', '轿车（轻型）', 'Xe con (hạng nhẹ)', 'ركاب (سيارة خفيفة)'],

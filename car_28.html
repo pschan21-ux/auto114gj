@@ -197,28 +197,33 @@ body{font-family:"Noto Sans KR",sans-serif;background:#f5f5f5;}
 <style>
 .brief-sec{background:#fff;border-radius:12px;padding:22px 22px 18px;margin-bottom:14px;color:#1a1a1a}
 html:not([lang="ko"]) .brief-sec{display:none}
+html[lang="ko"] .ru-appeal{display:none}
 .brief-sec .bf-ey{font-size:10px;font-weight:700;letter-spacing:2.5px;color:#c9a84c;margin-bottom:4px}
 .brief-sec h3{font-size:18px;font-weight:900;color:#0d1f3c;margin:0 0 2px}
-.brief-sec .bf-sub{font-size:12px;color:#888;margin:0 0 14px}
-.brief-sec .bf-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:22px;align-items:center}
-.brief-sec .bf-radar svg{width:100%;max-width:340px;display:block;margin:0 auto}
+.brief-sec .bf-sub{font-size:12px;color:#888;margin:0 0 16px}
 .brief-sec h4{font-size:13px;font-weight:800;color:#0d1f3c;margin:0 0 6px;padding-bottom:6px;border-bottom:2px solid #0d1f3c}
-.brief-sec table{width:100%;border-collapse:collapse;font-size:12.5px}
-.brief-sec td{padding:7px 0;border-bottom:1px solid #f0f0f0;vertical-align:top}
-.brief-sec td:first-child{width:9.5em;color:#999;font-weight:700;font-size:12px;white-space:nowrap}
-.brief-sec .bf-pc{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:18px}
+.brief-sec table{width:100%;border-collapse:collapse;font-size:13px}
+.brief-sec td{padding:8px 0;border-bottom:1px solid #f0f0f0;vertical-align:top}
+.brief-sec td:first-child{width:10em;color:#999;font-weight:700;font-size:12px;white-space:nowrap}
+.brief-sec .bf-pc{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:20px}
 .brief-sec ul{list-style:none;margin:0;padding:0}
 .brief-sec li{font-size:13px;line-height:1.6;padding:5px 0 5px 20px;position:relative;border-bottom:1px solid #f5f5f5}
 .brief-sec .bf-pro li:before{content:"\2714";position:absolute;left:1px;color:#0d1f3c;font-weight:700}
 .brief-sec .bf-con li:before{content:"\2013";position:absolute;left:3px;color:#999;font-weight:700}
 .brief-sec .bf-con h4{border-bottom-color:#999;color:#555}
+.brief-sec .bf-why{margin-top:20px;background:#faf8f2;border-left:3px solid #c9a84c;border-radius:0 8px 8px 0;padding:14px 16px 8px}
+.brief-sec .bf-why h4{border-bottom-color:#c9a84c}
+.brief-sec .bf-why li{border-bottom-color:#efe9da}
+.brief-sec .bf-why li:last-child{border-bottom:0}
+.brief-sec .bf-why li:before{content:"\2605";position:absolute;left:1px;color:#c9a84c}
 .brief-sec .bf-note{font-size:11px;color:#999;line-height:1.6;margin:14px 0 0}
-@media(max-width:640px){.brief-sec .bf-top,.brief-sec .bf-pc{grid-template-columns:1fr}.brief-sec .bf-radar svg{max-width:300px}}
+@media(max-width:640px){.brief-sec .bf-pc{grid-template-columns:1fr}}
 </style>
-<div class="bf-ey">VEHICLE BRIEFING</div><h3>한눈에 보는 차량 브리핑</h3><p class="bf-sub">준중형 SUV · 5가지 항목을 10점 만점으로 평가했습니다</p>
-<div class="bf-top"><div class="bf-radar"><svg viewBox="0 0 340 300" role="img" aria-label="연비 4점, 성능 6점, 실내공간 8점, 옵션 6점, 주행거리 10점"><polygon points="170.0,138.8 188.3,152.1 181.3,173.5 158.7,173.5 151.7,152.1" fill="none" stroke="#e6e6e6"/><polygon points="170.0,119.6 206.5,146.1 192.6,189.1 147.4,189.1 133.5,146.1" fill="none" stroke="#e6e6e6"/><polygon points="170.0,100.4 224.8,140.2 203.9,204.6 136.1,204.6 115.2,140.2" fill="none" stroke="#e6e6e6"/><polygon points="170.0,81.2 243.0,134.3 215.1,220.1 124.9,220.1 97.0,134.3" fill="none" stroke="#e6e6e6"/><polygon points="170.0,62.0 261.3,128.3 226.4,235.7 113.6,235.7 78.7,128.3" fill="none" stroke="#e6e6e6"/><line x1="170" y1="158" x2="170.0" y2="62.0" stroke="#e6e6e6"/><text x="170.0" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="#333">연비</text><line x1="170" y1="158" x2="261.3" y2="128.3" stroke="#e6e6e6"/><text x="289.8" y="125.1" text-anchor="start" font-size="14" font-weight="700" fill="#333">성능</text><line x1="170" y1="158" x2="226.4" y2="235.7" stroke="#e6e6e6"/><text x="244.1" y="265.9" text-anchor="start" font-size="14" font-weight="700" fill="#333">실내공간</text><line x1="170" y1="158" x2="113.6" y2="235.7" stroke="#e6e6e6"/><text x="95.9" y="265.9" text-anchor="end" font-size="14" font-weight="700" fill="#333">옵션</text><line x1="170" y1="158" x2="78.7" y2="128.3" stroke="#e6e6e6"/><text x="50.2" y="125.1" text-anchor="end" font-size="14" font-weight="700" fill="#333">주행거리</text><polygon points="170.0,119.6 224.8,140.2 215.1,220.1 136.1,204.6 78.7,128.3" fill="#0d1f3c" fill-opacity=".14" stroke="#0d1f3c" stroke-width="2.5" stroke-linejoin="round"/><circle cx="170.0" cy="119.6" r="3.5" fill="#0d1f3c"/><text x="170.0" y="110.6" text-anchor="middle" font-size="13" font-weight="900" fill="#c9a84c">4</text><circle cx="224.8" cy="140.2" r="3.5" fill="#0d1f3c"/><text x="238.1" y="140.9" text-anchor="middle" font-size="13" font-weight="900" fill="#c9a84c">6</text><circle cx="215.1" cy="220.1" r="3.5" fill="#0d1f3c"/><text x="223.4" y="236.5" text-anchor="middle" font-size="13" font-weight="900" fill="#c9a84c">8</text><circle cx="136.1" cy="204.6" r="3.5" fill="#0d1f3c"/><text x="127.9" y="220.9" text-anchor="middle" font-size="13" font-weight="900" fill="#c9a84c">6</text><circle cx="78.7" cy="128.3" r="3.5" fill="#0d1f3c"/><text x="65.4" y="129" text-anchor="middle" font-size="13" font-weight="900" fill="#c9a84c">10</text></svg></div><div><h4>주요 제원</h4><table><tr><td>엔진</td><td>1.6 가솔린 터보</td></tr><tr><td>최고출력</td><td>180마력 / 27.0kgf·m</td></tr><tr><td>변속기</td><td>8단 자동</td></tr><tr><td>공인 연비</td><td>약 12.5km/L</td></tr><tr><td>크기 (길이·폭·높이)</td><td>4,630 × 1,865 × 1,665mm</td></tr></table></div></div>
+<div class="bf-ey">VEHICLE BRIEFING</div><h3>한눈에 보는 차량 브리핑</h3><p class="bf-sub">준중형 SUV</p>
+<h4>주요 제원</h4><table><tr><td>엔진</td><td>1.6 가솔린 터보</td></tr><tr><td>최고출력</td><td>180마력 / 27.0kgf·m</td></tr><tr><td>변속기</td><td>8단 자동</td></tr><tr><td>공인 연비</td><td>약 12.5km/L</td></tr><tr><td>크기 (길이·폭·높이)</td><td>4,630 × 1,865 × 1,665mm</td></tr></table>
 <div class="bf-pc"><div class="bf-pro"><h4>장점</h4><ul><li>2.2만 km 저주행 차량</li><li>신형 투싼이라 실내와 트렁크가 넓음</li><li>통풍시트, 컨비니언스 패키지</li><li>180마력 터보로 힘이 충분함</li></ul></div><div class="bf-con"><h4>아쉬운 점</h4><ul><li>기본 트림(모던)이라 고급 옵션은 적음</li><li>연비는 보통 수준</li><li>크루즈 컨트롤이 일반형</li></ul></div></div>
-<p class="bf-note">· 점수 기준: 연비는 공인 연비(LPG는 연료비가 저렴해 1점 가산), 성능은 출력, 실내공간은 차급, 옵션은 장착 옵션, 주행거리는 7만 km를 10점으로 9천 km 늘 때마다 1점씩 낮췄습니다.<br>· 제원은 제조사 공개 자료 기준 대표값이며 연식·트림에 따라 다를 수 있습니다. 실제 차량 상태는 방문 확인을 권장합니다.</p>
+<div class="bf-why"><h4>투싼을 추천하는 이유</h4><ul><li>주행거리 22,000km — 거의 새 차예요.</li><li>무사고, 압류&#183;저당 0건.</li><li>2022년형 신형 투싼 — 미래지향적인 디자인.</li><li>1.6 터보 엔진 + 자동 변속기 — 경쾌한 주행.</li><li>열선핸들, 열선시트, 여름엔 통풍시트.</li><li>내비게이션, 후방카메라, 크루즈컨트롤, 가죽시트.</li></ul></div>
+<p class="bf-note">· 제원은 제조사 공개 자료 기준 대표값이며 연식·트림에 따라 다를 수 있습니다. 실제 차량 상태는 방문 확인을 권장합니다.</p>
 </section>
 <!-- BRIEF END -->
 <div class="card">

@@ -49,12 +49,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://auto114gj.com/car_10.html</loc>
-    <lastmod>2026-05-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://auto114gj.com/car_11.html</loc>
     <lastmod>2026-05-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -180,7 +174,6 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-  </url>
   <url>
     <loc>https://auto114gj.com/car_38.html</loc>
     <lastmod>2026-05-19</lastmod>
@@ -254,12 +247,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://auto114gj.com/car_61.html</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://auto114gj.com/car_62.html</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -268,12 +255,6 @@
   <url>
     <loc>https://auto114gj.com/car_63.html</loc>
     <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://auto114gj.com/car_64.html</loc>
-    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
